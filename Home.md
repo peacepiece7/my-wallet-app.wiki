@@ -26,7 +26,9 @@ fix[admin] : typo 수정
 
 # 📝깃-깃헙 전략
 
-## 프로젝트 개발
+## 프로젝트 개발 프로세스
+
+다음 순서로 개발을 진행합니다.
 
 1. 이슈를 발행합니다.
 2. feature 브랜치 에서 개발 후 dev 브랜치로 머지합니다. (pre-commit, pre-push 훅으로 lint, typecheck 됩니다.)
