@@ -1,4 +1,4 @@
-# 커밋 컨벤션
+# 🪐커밋 컨벤션 
 
 ## prefix
 
@@ -24,9 +24,9 @@ fix[admin] : typo 수정
 - src/components/Nav.tsx : ~를 ~로 수정
 ```
 
-## 깃-깃헙 전략
+# 📝깃-깃헙 전략
 
-### 프로젝트 개발
+## 프로젝트 개발
 
 1. 이슈를 발행합니다.
 2. feature 브랜치 에서 개발 후 dev 브랜치로 머지합니다. (pre-commit, pre-push 훅으로 lint, typecheck 됩니다.)
@@ -34,7 +34,7 @@ fix[admin] : typo 수정
 4. 머지 후 vercel의 preview로 수동 QA를 진행합니다.
 5. 최종적으로 main 브랜치로 PR 후 머지하여 배포합니다. PR 앞에 [Release]를 붙여서 어떤 기능이 추가된 배포 버전임을 작성합니다. 버저닝은 따로 하지 않습니다.
 
-### 모듈 (npm에 배포하는 패키지)
+## 모듈 (npm에 배포하는 패키지)
 
 모듈은 feature 브랜치에서 개발 후 main으로 머지하거나, main에 바로 추가합니다.
 
